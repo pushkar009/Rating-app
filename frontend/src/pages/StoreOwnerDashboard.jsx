@@ -1,5 +1,5 @@
 import React, { useEffect, useState, useContext } from "react";
-import axios from "axios";
+import { api } from "../api";
 import NavBar from "../components/NavBar";
 import { AuthContext } from "../context/AuthContext";
 import { DataTable } from "primereact/datatable";
