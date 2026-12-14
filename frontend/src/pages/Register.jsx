@@ -28,7 +28,7 @@ const Register = () => {
     try {
       const res = await api.post("/auth/register", { username, email, password, role: "user", address });
       alert("Registration successful! Please log in.");
-      navigate("/login");
+      navigate("/");
     } catch (err) {
       setError(err.response?.data?.error || "Registration failed try again.");
     }
